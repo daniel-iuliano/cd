@@ -1,0 +1,5 @@
+{
+  "name": "CoinEx Quant Assistant",
+  "description": "Production-grade 5-minute Trading Assistant for CoinEx crypto markets.",
+  "requestFramePermissions": []
+}
